@@ -1,0 +1,6 @@
+.godot/
+*.apk
+*.zip
+tools/*.zip
+tools/*.tpz
+tools/*.tar.xz
